@@ -1,90 +1,73 @@
 # Hi, I'm Ryan Abir 👋
 
-### Full Stack MERN & Flutter Developer
+### Full-Stack Software Engineer — CRM · E-commerce · AI Automation
 
-Building modern SaaS, AI-powered dashboards, and scalable web applications.
+I build custom business web apps — CRM, e-commerce, AI automation, and SaaS
+platforms — engineered full-stack and delivered fast with AI-assisted development,
+grounded in fundamentals. Based in Dhaka, open to freelance, remote roles, and
+startup collaborations.
 
----
-
-## 🚀 About Me
-
-* 🔭 Currently building: **AI-powered Finance & Property Management SaaS**
-* 🌱 Learning: Advanced Full Stack Architecture & AI Integrations
-* 💼 Focused on: Remote Jobs & Freelance SaaS Development
-* ⚡ Stack: MERN, Next.js, TypeScript, Firebase, Flutter
-* 🤖 Exploring: AI integrations with Gemini & OpenAI APIs
+🔗 **Portfolio:** [ryanabir.space](https://www.ryanabir.space) &nbsp;·&nbsp;
+much of my strongest work is client/internal software under NDA — the portfolio
+describes it by capability.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-### Frontend
+**Languages** — TypeScript · JavaScript · Python · SQL
 
-* React.js
-* Next.js
-* TypeScript
-* Tailwind CSS
-* Flutter
+**Frontend** — React · Next.js (App Router) · Tailwind CSS · TypeScript
 
-### Backend & Database
+**Backend** — Node.js / Express · Flask (Python) · REST & JSON APIs
 
-* Node.js
-* Express.js
-* Firebase
-* MongoDB
+**Databases** — PostgreSQL · Firebase/Firestore · Supabase · SQLite · MongoDB
+&nbsp;·&nbsp; ORMs: Drizzle, Prisma, SQLAlchemy · Redis
 
-### Tools & Platforms
+**AI** — LLM APIs (OpenAI, Google Gemini) · custom AI agents · agentic workflows
 
-* Git & GitHub
-* Vercel
-* Postman
-* Figma
+**Payments** — Stripe (checkout, webhooks, dunning, plan-gating)
+
+**Infra & Tooling** — Docker · Cloudflare Workers/Pages · Gunicorn · Traefik ·
+BullMQ · S3 / MinIO · Vitest / Playwright · Git & CI/CD
 
 ---
 
-## 🌟 Featured Projects
+## 🧩 What I build
 
-### 🏦 Family Finance Management SaaS
-
-AI-powered family finance and property management dashboard with:
-
-* Role-based authentication
-* AI financial insights
-* Property & income tracking
-* Responsive SaaS UI
-* Firebase backend
-
-🔗 Live Demo:
-https://family-fin-management.vercel.app/
-
-🔗 Repository:
-https://github.com/RyanAbir/family-fin-management
+- **AI-integrated business platforms** — HR, accounts, and automated sales with
+  custom AI agents driving marketing and task automation (RBAC, job queues, notifications)
+- **E-commerce / catalog systems** — Next.js storefronts with type-safe catalogs
+  and automated imports
+- **Financial-grade backends** — exact-decimal money handling, secure sessions,
+  large-file object storage
+- **Legacy modernization** — re-architecting older platforms onto modern stacks
+  without unnecessary rewrites
 
 ---
 
-### 🔐 SecureNotes
+## 🌟 Featured Public Builds
 
-Modern MERN authentication dashboard app with secure note management.
+### 🤖 JobFit Copilot
+An AI assistant that scores a profile against any job post, flags gaps, and drafts
+a tailored application — tracked in a dashboard.
+`Next.js` `TypeScript` `Supabase Auth` `Gemini API`
 
----
+### 💳 SaaS Billing Starter
+A complete Stripe billing lifecycle — checkout, webhooks, dunning, scheduled
+cancellation, and plan-based feature gating.
+`Next.js` `Stripe` `Prisma` `PostgreSQL` `Webhooks`
 
-### 📱 Personal Finance Flutter App
-
-Cross-platform Flutter + Firebase personal finance application.
-
----
-
-## 📫 Connect With Me
-
-* LinkedIn: [www.linkedin.com/in/ryanabir](http://www.linkedin.com/in/ryanabir)
-* GitHub: https://github.com/RyanAbir
+*(More on the portfolio, including client/internal work under NDA.)*
 
 ---
 
-## 📈 Current Goal
+## 📫 Connect
 
-Building portfolio-quality SaaS and AI-integrated applications for:
+- 🌐 Portfolio — [ryanabir.space](https://www.ryanabir.space)
+- 💼 LinkedIn — [linkedin.com/in/ryanabir](https://www.linkedin.com/in/ryanabir)
+- 🐙 GitHub — [github.com/RyanAbir](https://github.com/RyanAbir)
 
-* Remote Software Engineering roles
-* Freelancing opportunities
-* Startup collaborations
+---
+
+*Open to freelance projects, remote roles, and startup collaborations.*
